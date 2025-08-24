@@ -1,0 +1,17 @@
+Package: iscb2025package
+Title: Testing Collaboration at ISCB 2025
+Version: 0.0.0.9000
+Authors@R: c(
+  person(given = "Alessandro", 
+         family = "Gasparini", 
+         role = c("aut", "cre"), 
+         email = "alessandro@ellessenne.xyz",
+         comment = c(ORCID = "0000-0002-8319-7624"))
+  )
+Description: A simple package used to test collaboration using
+  GitHub as part of the "Good Software Engineering Practice for 
+  R Packages" pre-conference course.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
